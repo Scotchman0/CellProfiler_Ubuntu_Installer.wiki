@@ -15,4 +15,4 @@ It's entirely possible I abandon this in the future, but we'll see how things go
 
 Cheers,
 
-![Cellprofiler running in a ubuntu 18.04 VM](https://imgur.com/auu29Xq)
+![Cellprofiler running in a ubuntu 18.04 VM](https://imgur.com/a/qGRoReR)
