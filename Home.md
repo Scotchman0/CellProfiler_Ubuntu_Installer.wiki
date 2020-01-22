@@ -15,5 +15,5 @@ It's entirely possible I abandon this in the future, but we'll see how things go
 
 Cheers,
 
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/qGRoReR"><a href="//imgur.com/a/qGRoReR"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+Example image of CellProfiler running ClassifyPixels-Unet on a Ubuntu 18.04LTS VM
 https://imgur.com/a/qGRoReR
